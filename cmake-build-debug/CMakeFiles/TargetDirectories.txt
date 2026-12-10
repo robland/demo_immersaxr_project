@@ -1,0 +1,3 @@
+C:/Users/Okomb/CLionProjects/POC_ImmersaXR/cmake-build-debug/CMakeFiles/POC_ImmersaXR.dir
+C:/Users/Okomb/CLionProjects/POC_ImmersaXR/cmake-build-debug/CMakeFiles/edit_cache.dir
+C:/Users/Okomb/CLionProjects/POC_ImmersaXR/cmake-build-debug/CMakeFiles/rebuild_cache.dir
